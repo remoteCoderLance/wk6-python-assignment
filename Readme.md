@@ -37,4 +37,4 @@ A Python utility that downloads images from URLs while following Ubuntu principl
 1. Clone the repository:
 ```bash
 git clone https://github.com/yourusername/Ubuntu_Requests.git
-cd Ubuntu_Requests
+cd wk6-python-assignment
